@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pembayaran</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-black">
+
+  <!-- Header -->
+  <header class="bg-black text-white flex justify-between items-center p-4">
+    <div class="flex items-center gap-2">
+      <img src="asset/lg-removebg-preview.png" alt="logo" class="h-6" />
+      <span class="font-bold">Aledes.Sh01p</span>
+    </div>
+    <div class="text-sm">Halaman Pembayaran</div>
+  </header>
+
+  <!-- Main -->
+  <main class="max-w-2xl mx-auto bg-white mt-10 p-6 rounded-lg shadow space-y-6">
+    <h2 class="text-xl font-bold text-center">Detail Pembayaran</h2>
+
+    <div class="space-y-2 text-sm">
+      <div class="flex justify-between">
+        <span>Subtotal</span>
+        <span id="subtotal">Rp0</span>
+      </div>
+      <div class="flex justify-between">
+        <span>Ongkir</span>
+        <span id="ongkir">Rp15.000</span>
+      </div>
+      <div class="flex justify-between font-semibold border-t pt-2">
+        <span>Total</span>
+        <span id="total">Rp0</span>
+      </div>
+    </div>
+
+    <form id="formPembayaran" class="space-y-4 text-sm">
+      <div>
+        <label class="font-medium">Nama Lengkap</label>
+        <input type="text" required class="w-full border rounded px-3 py-2 mt-1" placeholder="Nama lengkap Anda" />
+      </div>
+      <div>
+        <label class="font-medium">Alamat Pengiriman</label>
+        <textarea required class="w-full border rounded px-3 py-2 mt-1" placeholder="Alamat lengkap Anda"></textarea>
+      </div>
+      <div>
+        <label class="font-medium">Metode Pembayaran</label>
+        <select required class="w-full border rounded px-3 py-2 mt-1">
+          <option value="">Pilih metode</option>
+          <option value="transfer">Transfer Bank</option>
+          <option value="cod">COD (Bayar di Tempat)</option>
+          <option value="ewallet">E-Wallet (OVO, Dana, dll)</option>
+        </select>
+      </div>
+      <button type="submit" class="w-full bg-black text-white py-2 rounded hover:bg-gray-800 transition">
+        Bayar Sekarang
+      </button>
+    </form>
+  </main>
+
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Pengguna</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#f3f6fd] font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-black text-white flex justify-between items-center p-4">
+    <div class="flex items-center gap-2">
+      <img src="asset/lg-removebg-preview.png" alt="logo" class="h-6" />
+      <span class="font-bold">Aledes.Sh01p</span>
+    </div>
+    <div class="w-1/2">
+      <input type="text" placeholder="Cari Produk.." class="w-full px-4 py-2 rounded-full text-black" />
+    </div>
+    <div class="flex items-center gap-4">
+      <span>Masuk</span>
+      <div class="relative">
+        <span class="absolute -top-2 -right-2 bg-red-500 text-xs text-white rounded-full w-5 h-5 flex items-center justify-center">0</span>
+        <svg class="w-6 h-6" fill="none" stroke="white" viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h14l-1.35 6.72A2 2 0 0117.7 21H8.3a2 2 0 01-1.95-1.56L4 5H2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+  </header>
+
+  <!-- Profile Card -->
+  <main class="max-w-6xl mx-auto p-6 mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 bg-white rounded-lg shadow-md">
+    
+    <!-- Left Profile -->
+    <div class="flex flex-col items-center justify-center border-r pb-6">
+      <div class="relative">
+        <img src="asset/CLOSE UP.jpg" alt="Avatar" class="w-24 h-24 rounded-full object-cover border-4 border-white shadow-md" />
+        <label for="upload" class="absolute bottom-0 right-0 bg-blue-600 text-white rounded-full p-1 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 4v16m8-8H4"/>
+          </svg>
+        </label>
+        <input id="upload" type="file" class="hidden" />
+      </div>
+      <h2 class="text-2xl font-bold mt-4">Kyoo</h2>
+    </div>
+
+    <!-- Right Form -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div>
+        <label class="block text-sm font-semibold mb-1">Nama Pertama</label>
+        <input type="text" class="w-full border px-3 py-2 rounded" />
+      </div>
+      <div>
+        <label class="block text-sm font-semibold mb-1">Nama Terakhir</label>
+        <input type="text" class="w-full border px-3 py-2 rounded" />
+      </div>
+      <div>
+        <label class="block text-sm font-semibold mb-1">Passwoord</label>
+        <input type="password" class="w-full border px-3 py-2 rounded" value="********" />
+      </div>
+      <div>
+        <label class="block text-sm font-semibold mb-1">Email Addres</label>
+        <input type="email" class="w-full border px-3 py-2 rounded" />
+      </div>
+      <div>
+        <label class="block text-sm font-semibold mb-1">Nomer Wa</label>
+        <input type="text" class="w-full border px-3 py-2 rounded" />
+      </div>
+      <div>
+        <label class="block text-sm font-semibold mb-1">Negara</label>
+        <input type="text" class="w-full border px-3 py-2 rounded" value="Italy" />
+      </div>
+      <div class="md:col-span-2">
+        <label class="block text-sm font-semibold mb-1">Daerah</label>
+        <input type="text" class="w-full border px-3 py-2 rounded" value="Depok" />
+      </div>
+      <div class="flex gap-4 md:col-span-2 mt-4">
+        <button class="bg-black text-white px-6 py-2 rounded hover:bg-gray-800">Simpan</button>
+        <button class="bg-black text-white px-6 py-2 rounded hover:bg-red-600">Keluar</button>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>

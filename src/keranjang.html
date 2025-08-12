@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keranjang Belanja</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-black">
+
+ <header class="bg-black text-white flex justify-between items-center p-4">
+  <!-- Kiri: Logo -->
+  <div class="flex items-center gap-2">
+    <img src="asset/lg-removebg-preview.png" alt="logo" class="h-6" />
+    <span class="font-bold">Aledes.Sh01p</span>
+  </div>
+
+  <!-- Tengah: Pencarian -->
+  <div class="w-1/2">
+    <input type="text" placeholder="Cari Produk..." class="w-full px-4 py-2 rounded-full text-black" />
+  </div>
+
+  <!-- Kanan: Belanja & Profil -->
+  <div class="flex items-center gap-4">
+    <a href="keranjang.html" class="relative">
+      <span class="text-white">🛒</span>
+      <span class="absolute -top-2 -right-2 bg-red-500 text-xs rounded-full px-1">0</span>
+    </a>
+    
+    <!-- Profil -->
+    <a href="profil.html" class="flex items-center gap-2">
+      <img src="asset/CLOSE UP.jpg" alt="Profil" class="w-8 h-8 rounded-full border-2 border-white object-cover" />
+      <span class="text-xs">Freya</span>
+    </a>
+  </div>
+</header>
+
+  <!-- Judul -->
+  <h2 class="text-center font-bold text-2xl my-6">Keranjang</h2>
+
+  <!-- Main Konten -->
+  <main class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 p-4">
+
+    <!-- Daftar Produk -->
+    <section class="md:col-span-2">
+      <div id="cart-items" class="border rounded-xl p-4 space-y-4">
+        <!-- Item keranjang akan dirender oleh keranjang.js -->
+      </div>
+    </section>
+
+    <!-- Total dan Checkout -->
+    <div class="border rounded-xl p-4 space-y-4">
+      <h3 class="text-xl font-bold">Cart Totals</h3>
+
+      <div class="flex justify-between text-sm border-b py-2">
+        <span>Subtotal</span>
+        <span id="subtotal">Rp0</span>
+      </div>
+
+      <div class="flex justify-between text-sm pb-4">
+        <span>Total</span>
+        <span id="total">Rp0</span>
+      </div>
+
+      <!-- Form Checkout -->
+      <form id="checkoutForm" class="space-y-3 text-sm">
+        <div>
+          <label class="font-semibold block mb-1">Nama Lengkap</label>
+          <input type="text" required class="w-full border rounded px-3 py-2" placeholder="Masukkan nama lengkap" />
+        </div>
+        <div>
+          <label class="font-semibold block mb-1">Alamat Pengiriman</label>
+          <textarea required class="w-full border rounded px-3 py-2" placeholder="Masukkan alamat lengkap..."></textarea>
+        </div>
+        <div>
+          <label class="font-semibold block mb-1">Metode Pembayaran</label>
+          <select required class="w-full border rounded px-3 py-2">
+            <option value="">Pilih metode</option>
+            <option value="transfer">Transfer Bank</option>
+            <option value="cod">Bayar di Tempat (COD)</option>
+            <option value="ewallet">E-Wallet (OVO, Dana, dll)</option>
+          </select>
+        </div>
+        <button type="submit" class="bg-black text-white w-full py-2 rounded hover:bg-gray-800 transition">
+          Checkout Sekarang
+        </button> 
+      </form>
+    </div>
+  </main>
+
+  <script src="keranjang.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aledes Shop</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="script.js" ></script>
+</head>
+<body class="bg-white text-black font-sans">
+  <!-- Navbar -->
+  <header class="bg-black text-white flex justify-between items-center p-4">
+  <!-- Kiri: Logo -->
+  <div class="flex items-center gap-2">
+    <img src="asset/lg-removebg-preview.png" alt="logo" class="h-6" />
+    <span class="font-bold">Aledes.Sh01p</span>
+  </div>
+
+  <!-- Tengah: Pencarian -->
+  <div class="w-1/2">
+    <input type="text" placeholder="Cari Produk..." class="w-full px-4 py-2 rounded-full text-black" />
+  </div>
+
+  <!-- Kanan: Belanja & Profil -->
+  <div class="flex items-center gap-4">
+    <a href="keranjang.html" class="relative">
+      <span class="text-white">🛒</span>
+      <span class="absolute -top-2 -right-2 bg-red-500 text-xs rounded-full px-1">0</span>
+    </a>
+    
+    <!-- Profil -->
+    <a href="profil.html" class="flex items-center gap-2">
+      <img src="asset/CLOSE UP.jpg" alt="Profil" class="w-8 h-8 rounded-full border-2 border-white object-cover" />
+      <span class="text-xs">Freya</span>
+    </a>
+  </div>
+</header>
+
+  <!-- Product Grid -->
+  <section class="p-8 font-metal">
+  <h2 class="text-3xl font-bold mb-4">ALL PRODUCTS</h2>
+  <div id="product-grid" class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    <!-- Dynamic products injected by JS -->
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white p-8 mt-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <h4 class="font-bold mb-2">ALEDES</h4>
+      </div>
+      <div>
+        <h4 class="font-bold mb-2">Product</h4>
+        <ul>
+          <li>Adidas</li>
+          <li>Reebok</li>
+          <li>Originals</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-2">Contact</h4>
+        <p>123 Jalan Sepatu, Jawa</p>
+        <p>Email: sales@aledesoriginal.com</p>
+      </div>
+    </div>
+    <div class="text-center mt-6 text-sm">
+      <p>&copy; 2025 ThriftingBrand Aledes. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
